@@ -1,3 +1,4 @@
+// Deployment trigger: no runtime behavior change.
 export interface Env {
   DB: D1Database;
 }
