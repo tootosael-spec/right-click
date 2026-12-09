@@ -1,4 +1,4 @@
-name = "right-click-api"
+name = "right-click"
 main = "worker/index.ts"
 compatibility_date = "2026-12-10"
 
